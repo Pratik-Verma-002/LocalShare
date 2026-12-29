@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LocalShare</string>
+    <string name="tile_receive_label">LocalShare Receive</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_send">Send</string>
+    <string name="nav_receive">Receive</string>
+    <string name="nav_files">Files</string>
+    <string name="nav_history">History</string>
+    <string name="developer_credit">Developed by CWP</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">लोकलशेयर</string>
+    <string name="tile_receive_label">लोकलशेयर रिसीव</string>
+    <string name="nav_home">होम</string>
+    <string name="nav_send">भेजें</string>
+    <string name="nav_receive">प्राप्त करें</string>
+    <string name="nav_files">फ़ाइलें</string>
+    <string name="nav_history">इतिहास</string>
+    <string name="developer_credit">CWP द्वारा विकसित</string>
+</resources>
